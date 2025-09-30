@@ -1,0 +1,203 @@
+/* ABOUT PAGE STYLES */
+.about-hero .hero-content {
+    max-width: 600px;
+}
+
+.mission {
+    display: grid;
+    gap: 40px;
+}
+
+.mission-content {
+    display: grid;
+    gap: 16px;
+}
+
+.mission-banner {
+    border-radius: var(--radius-extra-large);
+    overflow: hidden;
+}
+
+.values-grid {
+    display: grid;
+    gap: 24px;
+    margin-block-start: 40px;
+}
+
+.value-card {
+    padding: 24px;
+    border-radius: var(--radius-large);
+    background-color: var(--neutral-100);
+    box-shadow: var(--shadow-2);
+    transition: var(--transition-duration-quick) var(--transition-easing-quick);
+    display: grid;
+    gap: 12px;
+    text-align: center;
+}
+
+.value-card:hover {
+    box-shadow: var(--shadow-4);
+    transform: translateY(-4px);
+}
+
+.value-icon {
+    font-size: 4rem;
+    margin-inline: auto;
+    color: var(--primary-100);
+}
+
+.team-grid {
+    display: grid;
+    gap: 24px;
+    margin-block-start: 40px;
+}
+
+.team-card {
+    border-radius: var(--radius-large);
+    overflow: hidden;
+    box-shadow: var(--shadow-2);
+    transition: var(--transition-duration-quick) var(--transition-easing-quick);
+}
+
+.team-card:hover {
+    box-shadow: var(--shadow-4);
+}
+
+.team-banner {
+    aspect-ratio: 1;
+}
+
+.team-content {
+    padding: 24px;
+    display: grid;
+    gap: 8px;
+}
+
+.team-email {
+    color: var(--primary-100);
+    margin-block-start: 8px;
+    transition: var(--transition-duration-quick) var(--transition-easing-quick);
+}
+
+.team-email:hover {
+    text-decoration: underline;
+}
+
+.achievements-grid {
+    display: grid;
+    gap: 24px;
+    background-color: var(--primary-20);
+    padding: 40px;
+    border-radius: var(--radius-large);
+}
+
+.achievement-card {
+    text-align: center;
+    color: var(--neutral-100);
+}
+
+.testimonial-slider {
+    display: grid;
+    gap: 24px;
+    margin-block-start: 40px;
+}
+
+.testimonial-card {
+    background-color: var(--neutral-100);
+    border-radius: var(--radius-large);
+    padding: 32px;
+    box-shadow: var(--shadow-2);
+}
+
+.testimonial-content {
+    display: grid;
+    gap: 24px;
+}
+
+.quote-icon {
+    font-size: 4rem;
+    color: var(--primary-100);
+    opacity: 0.2;
+}
+
+.testimonial-author {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.author-avatar {
+    width: 56px;
+    height: 56px;
+    border-radius: var(--radius-circle);
+    overflow: hidden;
+}
+
+.cta-card {
+    background-color: var(--primary-40);
+    border-radius: var(--radius-large);
+    overflow: hidden;
+    color: var(--neutral-100);
+}
+
+.cta-content {
+    padding: 40px;
+    display: grid;
+    gap: 24px;
+}
+
+.cta-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.cta-banner {
+    aspect-ratio: 3 / 2;
+}
+
+@media (min-width: 768px) {
+    .values-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .team-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .achievements-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .cta-card {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+    
+    .cta-banner {
+        height: 100%;
+    }
+}
+
+@media (min-width: 992px) {
+    .mission {
+        grid-template-columns: 1fr 1fr;
+        align-items: center;
+    }
+    
+    .values-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+    
+    .team-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+    
+    .achievements-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+    
+    .testimonial-slider {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}

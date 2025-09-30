@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | Wealthome</title>
+    <meta name="description" content="Login to your Wealthome account">
+    
+    <!-- Favicon -->
+    <link rel="shortcut icon" href="./favicon.svg" type="image/svg+xml">
+
+    <!-- Google fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <!-- Google icon link -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,400,0..1,0" />
+
+    <!-- Custom CSS link -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="login.css">
+</head>
+<body>
+    
+    <!-- HEADER -->
+    <header class="header" data-header>
+        <div class="container">
+            <a href="index.html" class="log">
+               <img src="./images/logo.png" width="190" height="28" alt="Wealthome"> 
+            </a>
+
+            <nav class="navbar" data-navbar>
+                <ul class="navbar-list">
+                    <li>
+                        <a href="index.html" class="navbar-link label-medium">Home</a>
+                    </li>
+
+                    <li>
+                        <a href="rent.html" class="navbar-link label-medium">Rent</a>
+                    </li>
+
+                    <li>
+                        <a href="sell.html" class="navbar-link label-medium">Sell</a>
+                    </li>
+
+                    <li>
+                        <a href="buy.html" class="navbar-link label-medium">Buy</a>
+                    </li>
+
+                    <li>
+                        <a href="about.html" class="navbar-link label-medium">About</a>
+                    </li>
+                </ul>
+
+                <div class="navbar-wrapper">
+                    <a href="login.html" class="btn-link large-medium active">Login</a>
+
+                    <a href="register.html" class="btn btn-fill label-medium">Register</a>
+                </div>
+            </nav>
+
+            <button class="nav-toggle-btn icon-btn active" aria-label="toggle navbar" data-nav-toggler>
+                <span class="material-symbols-rounded open" aria-hidden="true">menu</span>
+                <span class="material-symbols-rounded close" aria-hidden="true">close</span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <article>
+            <!-- LOGIN SECTION -->
+            <section class="section login">
+                <div class="container">
+                    <div class="login-card">
+                        <div class="login-content">
+                            <h2 class="headline-medium">Welcome Back</h2>
+                            <p class="body-large">Sign in to access your account and continue your property search</p>
+                            
+                            <form action="#" class="login-form">
+                                <div class="input-group">
+                                    <label for="email" class="label-medium">Email Address</label>
+                                    <div class="input-wrapper">
+                                        <input type="email" id="email" name="email" placeholder="Enter your email" class="input-field body-medium" required>
+                                        <span class="material-symbols-rounded input-icon" aria-hidden="true">mail</span>
+                                    </div>
+                                </div>
+
+                                <div class="input-group">
+                                    <label for="password" class="label-medium">Password</label>
+                                    <div class="input-wrapper">
+                                        <input type="password" id="password" name="password" placeholder="Enter your password" class="input-field body-medium" required>
+                                        <span class="material-symbols-rounded input-icon" aria-hidden="true">lock</span>
+                                        <button type="button" class="password-toggle" aria-label="toggle password visibility">
+                                            <span class="material-symbols-rounded" aria-hidden="true">visibility_off</span>
+                                        </button>
+                                    </div>
+                                    <a href="forgot-password.html" class="forgot-password body-medium">Forgot password?</a>
+                                </div>
+
+                                <button type="submit" class="btn btn-fill login-btn">
+                                    <span class="label-medium">Sign In</span>
+                                </button>
+
+                                <div class="divider">
+                                    <span class="divider-line"></span>
+                                    <span class="divider-text body-medium">or</span>
+                                    <span class="divider-line"></span>
+                                </div>
+
+                                <div class="social-login">
+                                    <button type="button" class="social-btn">
+                                        <img src="./images/google.svg" alt="Google" width="24" height="24">
+                                        <span class="label-medium">Continue with Google</span>
+                                    </button>
+                                    <button type="button" class="social-btn">
+                                        <img src="./images/facebook.svg" alt="Facebook" width="24" height="24">
+                                        <span class="label-medium">Continue with Facebook</span>
+                                    </button>
+                                </div>
+
+                                <p class="register-text body-medium">
+                                    Don't have an account? <a href="register.html" class="register-link">Register now</a>
+                                </p>
+                            </form>
+                        </div>
+
+                        <figure class="login-banner">
+                            <img src="./images/login-banner.jpg" width="600" height="750" loading="lazy" alt="Login banner" class="img-cover">
+                        </figure>
+                    </div>
+                </div>
+            </section>
+        </article>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer"> 
+        <div class="footer-top">
+            <div class="container">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <img src="./images/logo.png" width="190" height="28" alt="Wealthome">
+                    </a>
+                    <p class="body-medium footer-text">
+                        Your trusted partner in real estate. Find, buy, sell or rent properties with ease.
+                    </p>
+                </div>
+
+                <nav class="footer-nav" aria-labelledby="nav-label-1">
+                    <p class="title-small footer-list-title" id="nav-label-1">Quick Links</p>
+                    <ul class="footer-list">
+                        <li><a href="index.html" class="body-medium footer-link">Home</a></li>
+                        <li><a href="rent.html" class="body-medium footer-link">Rent</a></li>
+                        <li><a href="sell.html" class="body-medium footer-link">Sell</a></li>
+                        <li><a href="buy.html" class="body-medium footer-link">Buy</a></li>
+                    </ul>
+                </nav>
+
+                <nav class="footer-nav" aria-labelledby="nav-label-2">
+                    <p class="title-small footer-list-title" id="nav-label-2">Support</p>
+                    <ul class="footer-list">
+                        <li><a href="about.html" class="body-medium footer-link">About Us</a></li>
+                        <li><a href="contact.html" class="body-medium footer-link">Contact Us</a></li>
+                        <li><a href="privacy.html" class="body-medium footer-link">Privacy Policy</a></li>
+                        <li><a href="terms.html" class="body-medium footer-link">Terms & Conditions</a></li>
+                    </ul>
+                </nav>
+
+                <nav class="footer-nav" aria-labelledby="nav-label-3">
+                    <p class="title-small footer-list-title" id="nav-label-3">Get in touch</p>
+                    <ul class="footer-list">
+                        <li><a href="mailto:hello@wealthome.com" class="body-medium footer-link">hello@wealthome.com</a></li>
+                        <li><address class="address body-medium">4140 Parker Rd. Allentown, New Mexico 31134</address></li>
+                        <li>
+                            <ul class="social-list">
+                                <li><a href="#" class="social-link"><img src="./images/facebook.svg" alt="facebook"></a></li>
+                                <li><a href="#" class="social-link"><img src="./images/twitter.svg" alt="twitter"></a></li>
+                                <li><a href="#" class="social-link"><img src="./images/insta.svg" alt="instagram"></a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container">
+                <p class="copyright body-medium">
+                    Copyright 2025 codewithmaari | All rights reserved
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom JS link -->
+    <script src="script.js" defer></script>
+</body>
+</html>

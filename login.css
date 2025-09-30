@@ -1,0 +1,151 @@
+/* LOGIN PAGE STYLES */
+.login {
+    padding-block: 80px;
+}
+
+.login-card {
+    display: grid;
+    background-color: var(--neutral-100);
+    border-radius: var(--radius-extra-large);
+    overflow: hidden;
+    box-shadow: var(--shadow-4);
+}
+
+.login-content {
+    padding: 40px 24px;
+}
+
+.login-form {
+    margin-block-start: 32px;
+    display: grid;
+    gap: 24px;
+}
+
+.input-group {
+    display: grid;
+    gap: 8px;
+}
+
+.input-wrapper {
+    position: relative;
+}
+
+.input-field {
+    width: 100%;
+    height: 56px;
+    padding-inline: 16px 48px;
+    border: 1px solid var(--neutral-90);
+    border-radius: var(--radius-medium);
+    transition: var(--transition-duration-quick) var(--transition-easing-quick);
+}
+
+.input-field:focus {
+    border-color: var(--primary-100);
+    box-shadow: 0 0 0 2px var(--primary-40);
+}
+
+.input-icon {
+    position: absolute;
+    top: 50%;
+    left: 16px;
+    translate: 0 -50%;
+    color: var(--neutral-50);
+}
+
+.password-toggle {
+    position: absolute;
+    top: 50%;
+    right: 16px;
+    translate: 0 -50%;
+    color: var(--neutral-50);
+    background: none;
+    border: none;
+}
+
+.forgot-password {
+    justify-self: end;
+    color: var(--neutral-40);
+    transition: var(--transition-duration-quick) var(--transition-easing-quick);
+}
+
+.forgot-password:hover {
+    color: var(--primary-100);
+}
+
+.login-btn {
+    width: 100%;
+}
+
+.divider {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    color: var(--neutral-50);
+}
+
+.divider-line {
+    flex-grow: 1;
+    height: 1px;
+    background-color: var(--neutral-90);
+}
+
+.social-login {
+    display: grid;
+    gap: 12px;
+}
+
+.social-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    height: 48px;
+    padding-inline: 24px;
+    border: 1px solid var(--neutral-90);
+    border-radius: var(--radius-full);
+    transition: var(--transition-duration-quick) var(--transition-easing-quick);
+}
+
+.social-btn:hover {
+    background-color: var(--neutral-95);
+}
+
+.register-text {
+    text-align: center;
+    color: var(--neutral-40);
+}
+
+.register-link {
+    color: var(--primary-100);
+    font-weight: var(--weight-semiBold);
+    transition: var(--transition-duration-quick) var(--transition-easing-quick);
+}
+
+.register-link:hover {
+    text-decoration: underline;
+}
+
+.login-banner {
+    aspect-ratio: 600 / 750;
+}
+
+@media (min-width: 768px) {
+    .login-card {
+        grid-template-columns: 1fr 1fr;
+    }
+    
+    .login-content {
+        padding: 60px;
+    }
+}
+
+@media (min-width: 992px) {
+    .login {
+        padding-block: 120px;
+    }
+    
+    .login-card {
+        max-width: 1200px;
+        margin-inline: auto;
+    }
+}
